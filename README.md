@@ -31,3 +31,12 @@ Keep the posts up, the account public and the likes in place until the results a
 - Floor post verified: https://x.com/makefunai/status/2129538928789303646 — ColorCraft / John Kirby, $11,000+ Stripe-verified revenue.
 - Play codes verified live via the make.fun API (n0..n3): makefun-organ-trinket-whale, makefun-vase-viola-melody, makefun-lime-swallow-newt, makefun-pueblo-shovel-castle.
 - Targets and drafts: see the build notes — filled in once the timeline walk confirms the 4 newest pool posts.
+
+## Quote targets (verified 8 Dec 2026 via api.fxtwitter.com)
+
+1. https://x.com/makefunai/status/2130201883029463129 — thread post, token-radar bounty, 8 Dec 14:24 WIB, 49 likes / 42 quotes.
+2. https://x.com/makefunai/status/2130201577667584226 — Dan Kulkov / Wow Keywords, $26.8K Stripe-verified, 8 Dec 14:23 WIB, 97 likes / 75 quotes.
+3. https://x.com/makefunai/status/2130159448891310362 — thread post, u-raina one-line bounty, 8 Dec 11:36 WIB, 47 likes / 38 quotes.
+4. https://x.com/makefunai/status/2130159120573501688 — Daniel Pope / Marketing Vault, ~$12K/month, 8 Dec 11:34 WIB, 102 likes / 88 quotes.
+
+Quote each one from @reflyan95 (X Repost, then Quote — never a plain reply), like each make.fun post first, and keep everything public until results are out. Draft texts are in the build notes.
